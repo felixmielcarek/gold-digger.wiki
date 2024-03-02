@@ -1,4 +1,6 @@
 # Branch rules
 
-* Each branch has to correspond to an issue.
-* Branch names have to follow this pattern : `features/dev_[3_digit_issue_number]`
+To create a branch, select an issue, then :
+* assign yourself
+* change the project status to `In progress`
+* in `Development section`, click on `Create a branch`
